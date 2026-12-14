@@ -1,2 +1,8 @@
 # acme-docs
-Product documentation site for Acme Widgets (MkDocs)
+
+Customer documentation for Acme Widgets, built with MkDocs.
+
+```
+pip install mkdocs mkdocs-material
+mkdocs serve
+```

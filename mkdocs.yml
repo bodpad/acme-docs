@@ -1,0 +1,7 @@
+site_name: Acme Widgets docs
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Billing: billing.md
